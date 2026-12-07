@@ -217,7 +217,7 @@ Distributed under the MIT License. See [`LICENSE`](LICENSE) for more information
 
 <div align="center">
 
-Built with 💗 and 🎵 by **Kavyashree**
+Built with 💗 by **Kavyashree**
 
 If you like this project, please give it a ⭐ on GitHub!
 
