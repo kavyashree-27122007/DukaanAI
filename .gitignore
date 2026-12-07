@@ -1,0 +1,11 @@
+node_modules/
+frontend/dist/
+.env
+.env.local
+database/*.sqlite
+database/*.sqlite-wal
+database/*.sqlite-shm
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
